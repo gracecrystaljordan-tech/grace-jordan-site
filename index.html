@@ -84,6 +84,7 @@ nav a:hover { color: var(--sage); }
 section { padding: 84px 0; }
 section.alt { background: var(--paper); }
 .split { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: center; }
+.wrap.narrow { max-width: 780px; }
 .split.flip { grid-template-columns: 1.2fr 0.8fr; }
 .photo { border-radius: 24px; overflow: hidden; background: var(--sage-soft); }
 .photo img { width: 100%; height: 100%; object-fit: cover; }
@@ -193,10 +194,10 @@ footer { padding: 28px 0; font-size: 0.88rem; color: #4d5f58; text-align: center
     <a class="brand" href="#top">Grace Jordan</a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#work">Work with me</a></li>
         <li><a href="#speaking">Speaking</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -227,21 +228,6 @@ footer { padding: 28px 0; font-size: 0.88rem; color: #4d5f58; text-align: center
       </div>
       <div class="arch">
         <img src="img/dark.jpg" alt="Grace Jordan smiling with her arms crossed against a dark backdrop" width="1200" height="1800">
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="alt">
-    <div class="wrap split">
-      <div class="photo tall">
-        <img src="img/about.jpg" alt="Grace Jordan smiling softly beside a stone column, with trees and a city building softly blurred behind her" width="2000" height="1333">
-      </div>
-      <div class="about-text">
-        <p class="eyebrow">About</p>
-        <h2>Background</h2>
-        <p>I earned my BS in Accounting from Utah Valley University in December 2026, and a Master of Accountancy and the CPA path are next. I am also a mom, which keeps me practical, organized and very good at focusing on what matters most.</p>
-        <p>My work so far has taken me from running the daily books of a retail store to evaluating NGO performance in Accra, Ghana and presenting findings in Tokyo. Now I am also building Dispatch Pro, a scheduling tool for Utah trades, and my next step is interviewing the dispatchers and owners who would use it. The common thread is the same: turning messy data into something people can trust and act on.</p>
-        <p>Clear, accurate financial information helps people make good decisions, and that is the part of the work I enjoy most.</p>
       </div>
     </div>
   </section>
@@ -360,17 +346,11 @@ footer { padding: 28px 0; font-size: 0.88rem; color: #4d5f58; text-align: center
           <p>A steady rhythm of check-ins and updates, so your numbers stay current and you always know where your cash stands.</p>
         </article>
       </div>
-      <div class="desk">
-        <img src="img/desk.jpg" alt="Grace Jordan working at a laptop at a conference table" width="1400" height="934">
-      </div>
     </div>
   </section>
 
   <section id="speaking" class="speaking">
-    <div class="wrap split">
-      <div class="photo">
-        <img src="img/bench.jpg" alt="Grace Jordan seated on a park bench in a patterned black blouse and glasses, smiling softly at the camera" width="1400" height="2100">
-      </div>
+    <div class="wrap narrow">
       <div>
         <p class="eyebrow">Speaking</p>
         <h2>Talks on finance and accounting</h2>
@@ -388,11 +368,20 @@ footer { padding: 28px 0; font-size: 0.88rem; color: #4d5f58; text-align: center
     </div>
   </section>
 
-  <section class="alt" aria-label="Beyond work">
-    <div class="wrap life">
-      <div class="photo">
-        <img src="img/profile.jpg" alt="Close portrait of Grace Jordan looking thoughtfully to the side" width="1200" height="1800">
+  <section id="about">
+    <div class="wrap narrow">
+      <div class="about-text">
+        <p class="eyebrow">About</p>
+        <h2>Background</h2>
+        <p>I earned my BS in Accounting from Utah Valley University in December 2026, and a Master of Accountancy and the CPA path are next. I am also a mom, which keeps me practical, organized and very good at focusing on what matters most.</p>
+        <p>My work so far has taken me from running the daily books of a retail store to evaluating NGO performance in Accra, Ghana and presenting findings in Tokyo. Now I am also building Dispatch Pro, a scheduling tool for Utah trades, and my next step is interviewing the dispatchers and owners who would use it. The common thread is the same: turning messy data into something people can trust and act on.</p>
+        <p>Clear, accurate financial information helps people make good decisions, and that is the part of the work I enjoy most.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-label="Beyond work">
+    <div class="wrap narrow">
       <div>
         <p class="eyebrow">Beyond the numbers</p>
         <h2>What keeps me grounded</h2>
